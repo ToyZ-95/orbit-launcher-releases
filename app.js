@@ -13,9 +13,9 @@ const SCREENS = [
   },
   {
     src: 'assets/screenshots/clock-customization.jpg',
-    caption: 'Clock Studio (23 Styles)',
+    caption: 'Clock Studio',
     tag: '02 / 07 • CLOCK STUDIO',
-    title: '23 Clock Styles with Live Studio Controls',
+    title: 'Select from Multiple Available Clock Designs',
     desc: 'Preview changes in real time across Niagara Stacked, Digital Blocks, Material You, Nothing, Pixel, OnePlus, iOS, Futurism, and custom analog faces—then fine-tune alignment, scale, weight, opacity, and format.',
     bullets: [
       'Scale from 0.7× to 1.3× and font weight from W100 to W900',

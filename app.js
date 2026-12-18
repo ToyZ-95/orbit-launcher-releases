@@ -85,26 +85,6 @@ const SCREENS = [
   }
 ];
 
-function initHeroSwitcher() {
-  const previewImg = document.getElementById('hero-preview-img');
-  const chips = document.querySelectorAll('[data-hero-src]');
-  if (!previewImg || !chips.length) return;
-
-  chips.forEach((chip) => {
-    chip.addEventListener('click', () => {
-      const nextSrc = chip.getAttribute('data-hero-src');
-      const nextAlt = chip.getAttribute('data-hero-alt');
-      if (!nextSrc) return;
-
-      previewImg.src = nextSrc;
-      if (nextAlt) previewImg.alt = nextAlt;
-
-      chips.forEach((btn) => btn.classList.remove('is-active'));
-      chip.classList.add('is-active');
-    });
-  });
-}
-
 function initWalkthrough(openLightboxAt) {
   const tabs = Array.from(document.querySelectorAll('.tour-tab'));
   const panel = document.getElementById('tour-panel');
@@ -174,7 +154,6 @@ function initLightbox() {
   const closeBtn = document.getElementById('lightbox-close');
   const prevBtn = document.getElementById('lightbox-prev');
   const nextBtn = document.getElementById('lightbox-next');
-  const galleryButtons = document.querySelectorAll('[data-gallery-index]');
 
   if (!dialog || !img || !caption) return () => {};
 
@@ -192,12 +171,6 @@ function initLightbox() {
     showIndex(index);
     if (!dialog.open) dialog.showModal();
   }
-
-  galleryButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      openAt(Number(btn.getAttribute('data-gallery-index')));
-    });
-  });
 
   closeBtn?.addEventListener('click', () => dialog.close());
   prevBtn?.addEventListener('click', () => showIndex(activeIndex - 1));
@@ -464,7 +437,6 @@ async function hydrateReleaseState() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  initHeroSwitcher();
   const openLightboxAt = initLightbox();
   initWalkthrough(openLightboxAt);
   initScrollReveal();

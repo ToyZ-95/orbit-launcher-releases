@@ -128,6 +128,9 @@
         <p id="release-meta-note" class="release-note">
           First public signed APK &amp; in-app updater are launching soon via GitHub Releases.
         </p>
+        <p id="detected-arch-note" class="arch-note">
+          Detected target: <strong id="hero-arch-label">arm64-v8a</strong> • <span id="hero-downloads-count">0 APK downloads</span>
+        </p>
 
         <dl class="hero-stats">
           <div class="stat-pill">
@@ -549,12 +552,20 @@
               <strong id="meta-version">—</strong>
             </div>
             <div class="meta-box">
+              <span class="meta-label">Architecture</span>
+              <strong id="meta-arch">—</strong>
+            </div>
+            <div class="meta-box">
               <span class="meta-label">APK Size</span>
               <strong id="meta-size">—</strong>
             </div>
             <div class="meta-box">
               <span class="meta-label">SHA-256</span>
               <code id="meta-sha">—</code>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">APK Downloads</span>
+              <strong id="meta-downloads">—</strong>
             </div>
           </div>
         </div>
@@ -569,7 +580,9 @@
           >
             <span id="release-download-label">Coming Soon — Star on GitHub</span>
           </a>
-          <span class="android-req">Requires Android 8.0+ • Signed Universal APK</span>
+          <span class="android-req" id="release-req-note">
+            Requires Android 8.0+ • Auto-matched Split-ABI APK (<a href="https://github.com/ToyZ-95/orbit-launcher-releases/releases" target="_blank" rel="noopener noreferrer">all builds</a>)
+          </span>
         </div>
       </div>
     </section>

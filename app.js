@@ -250,12 +250,168 @@ function formatBytes(bytes) {
   return `${mb.toFixed(1)} MB`;
 }
 
+/**
+ * Detects the best Android ABI (`arm64-v8a`, `armeabi-v7a`, or `x86_64`) for the
+ * visitor's device using User-Agent Client Hints first, then UA/platform fallback.
+ * Desktop visitors default to `arm64-v8a` (standard modern Android phones).
+ */
+async function detectDeviceAbi() {
+  const fallback = { abi: 'arm64-v8a', reason: 'Android 64-bit default' };
+
+  try {
+    if (navigator.userAgentData?.getHighEntropyValues) {
+      const hints = await navigator.userAgentData.getHighEntropyValues([
+        'architecture',
+        'bitness',
+        'platform'
+      ]);
+      const arch = String(hints.architecture || '').toLowerCase();
+      const bitness = String(hints.bitness || '').toLowerCase();
+      const platform = String(hints.platform || '').toLowerCase();
+
+      if (platform === 'android' || platform === 'linux' || platform === '') {
+        if (arch === 'arm' && bitness === '32') {
+          return { abi: 'armeabi-v7a', reason: 'ARM 32-bit detected' };
+        }
+        if (arch === 'arm' && (bitness === '64' || bitness === '')) {
+          return { abi: 'arm64-v8a', reason: 'ARM64 detected' };
+        }
+        if (arch === 'x86' && bitness === '64' && platform === 'android') {
+          return { abi: 'x86_64', reason: 'Android x86_64 detected' };
+        }
+      } else {
+        return { abi: 'arm64-v8a', reason: 'Android 64-bit (for mobile)' };
+      }
+    }
+  } catch {
+    // Ignore Client Hints errors and fall back to userAgent parsing.
+  }
+
+  const ua = `${navigator.userAgent || ''} ${navigator.platform || ''}`.toLowerCase();
+  if (/android/.test(ua)) {
+    if (/armeabi|armv7|armhf/.test(ua) && !/arm64|aarch64|armv8/.test(ua)) {
+      return { abi: 'armeabi-v7a', reason: 'ARMv7 detected' };
+    }
+    if (/x86_64|x64|amd64/.test(ua)) {
+      return { abi: 'x86_64', reason: 'Android x86_64 detected' };
+    }
+    if (/aarch64|arm64|armv8/.test(ua)) {
+      return { abi: 'arm64-v8a', reason: 'ARM64 detected' };
+    }
+    return fallback;
+  }
+
+  return { abi: 'arm64-v8a', reason: 'Android 64-bit (for mobile)' };
+}
+
+function resolveAbiAsset(data, detectedAbi) {
+  if (data.apks && typeof data.apks === 'object') {
+    if (data.apks[detectedAbi]?.apkUrl) {
+      return { abi: detectedAbi, ...data.apks[detectedAbi] };
+    }
+    const defaultAbi = data.defaultAbi || 'arm64-v8a';
+    if (data.apks[defaultAbi]?.apkUrl) {
+      return { abi: defaultAbi, ...data.apks[defaultAbi] };
+    }
+    const firstKey = Object.keys(data.apks)[0];
+    if (firstKey && data.apks[firstKey]?.apkUrl) {
+      return { abi: firstKey, ...data.apks[firstKey] };
+    }
+  }
+
+  return {
+    abi: data.defaultAbi || 'arm64-v8a',
+    apkUrl: data.apkUrl,
+    sha256: data.sha256,
+    sizeBytes: data.sizeBytes
+  };
+}
+
+async function fetchTotalApkDownloads() {
+  const CACHE_KEY = 'orbit_releases_dl_cache_v1';
+  const CACHE_TTL_MS = 5 * 60 * 1000;
+
+  try {
+    const cachedRaw = localStorage.getItem(CACHE_KEY);
+    if (cachedRaw) {
+      const cached = JSON.parse(cachedRaw);
+      if (
+        cached &&
+        typeof cached.count === 'number' &&
+        Date.now() - cached.ts < CACHE_TTL_MS
+      ) {
+        return cached.count;
+      }
+    }
+  } catch {
+    // Ignore storage read issues.
+  }
+
+  try {
+    const resp = await fetch(
+      'https://api.github.com/repos/ToyZ-95/orbit-launcher-releases/releases?per_page=30',
+      { headers: { Accept: 'application/vnd.github+json' } }
+    );
+    if (!resp.ok) return null;
+    const releases = await resp.json();
+    if (!Array.isArray(releases)) return null;
+
+    let total = 0;
+    for (const release of releases) {
+      if (!Array.isArray(release.assets)) continue;
+      for (const asset of release.assets) {
+        if (typeof asset.name === 'string' && asset.name.endsWith('.apk')) {
+          total += Number(asset.download_count || 0);
+        }
+      }
+    }
+
+    try {
+      localStorage.setItem(CACHE_KEY, JSON.stringify({ count: total, ts: Date.now() }));
+    } catch {
+      // Ignore storage write issues.
+    }
+    return total;
+  } catch {
+    return null;
+  }
+}
+
 async function hydrateReleaseState() {
+  const detected = await detectDeviceAbi();
+  const heroArchLabel = document.getElementById('hero-arch-label');
+  const heroDownloadsEl = document.getElementById('hero-downloads-count');
+  const metaDownloads = document.getElementById('meta-downloads');
+
+  if (heroArchLabel) {
+    heroArchLabel.textContent = `${detected.abi} (${detected.reason})`;
+  }
+
+  const downloadsPromise = fetchTotalApkDownloads().then((count) => {
+    const formatted =
+      typeof count === 'number'
+        ? `${count.toLocaleString()} APK download${count === 1 ? '' : 's'}`
+        : 'Downloads tracked via GitHub';
+    if (heroDownloadsEl) heroDownloadsEl.textContent = formatted;
+    if (metaDownloads) {
+      metaDownloads.textContent =
+        typeof count === 'number' ? count.toLocaleString() : '—';
+    }
+    return count;
+  });
+
   try {
     const response = await fetch('./latest.json', { cache: 'no-store' });
     if (!response.ok) return;
     const data = await response.json();
-    if (!data || data.status === 'coming_soon' || !data.apkUrl || !data.version) {
+    if (!data || data.status === 'coming_soon') {
+      await downloadsPromise;
+      return;
+    }
+
+    const asset = resolveAbiAsset(data, detected.abi);
+    if (!asset?.apkUrl || !data.version) {
+      await downloadsPromise;
       return;
     }
 
@@ -267,18 +423,19 @@ async function hydrateReleaseState() {
     const releaseBtnLabel = document.getElementById('release-download-label');
     const detailsRow = document.getElementById('release-details-row');
     const metaVersion = document.getElementById('meta-version');
+    const metaArch = document.getElementById('meta-arch');
     const metaSize = document.getElementById('meta-size');
     const metaSha = document.getElementById('meta-sha');
 
     if (heroCta && heroLabel) {
       heroCta.classList.remove('is-coming-soon');
       heroCta.removeAttribute('aria-disabled');
-      heroCta.href = data.apkUrl;
-      heroLabel.textContent = `Download Orbit v${data.version} APK`;
+      heroCta.href = asset.apkUrl;
+      heroLabel.textContent = `Download Orbit v${data.version} (${asset.abi})`;
     }
 
     if (heroNote) {
-      heroNote.textContent = `Latest build v${data.version} (${formatBytes(data.sizeBytes)}) • Signed Universal Android APK`;
+      heroNote.textContent = `Latest build v${data.version} • ${asset.abi} (${formatBytes(asset.sizeBytes)}) • Signed Android APK`;
     }
 
     if (statusText) {
@@ -287,17 +444,20 @@ async function hydrateReleaseState() {
 
     if (releaseBtn && releaseBtnLabel) {
       releaseBtn.classList.remove('is-coming-soon');
-      releaseBtn.href = data.apkUrl;
+      releaseBtn.href = asset.apkUrl;
       releaseBtn.removeAttribute('target');
-      releaseBtnLabel.textContent = `Download v${data.version} APK`;
+      releaseBtnLabel.textContent = `Download v${data.version} (${asset.abi})`;
     }
 
-    if (detailsRow && metaVersion && metaSize && metaSha) {
+    if (detailsRow && metaVersion && metaArch && metaSize && metaSha) {
       detailsRow.hidden = false;
       metaVersion.textContent = `v${data.version}${data.buildNumber ? ` (${data.buildNumber})` : ''}`;
-      metaSize.textContent = formatBytes(data.sizeBytes);
-      metaSha.textContent = data.sha256 ? `${data.sha256.slice(0, 16)}…` : 'Verified';
+      metaArch.textContent = asset.abi;
+      metaSize.textContent = formatBytes(asset.sizeBytes);
+      metaSha.textContent = asset.sha256 ? `${asset.sha256.slice(0, 16)}…` : 'Verified';
     }
+
+    await downloadsPromise;
   } catch {
     // Keep Coming Soon state when offline or manifest is not yet published.
   }

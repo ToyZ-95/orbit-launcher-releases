@@ -346,10 +346,22 @@ code {
 }
 
 .release-note {
-  margin: 0.85rem 0 2rem;
+  margin: 0.85rem 0 0.35rem;
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--text-dim);
+}
+
+.arch-note {
+  margin: 0 0 1.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.arch-note strong {
+  color: var(--accent-mint);
+  font-weight: 600;
 }
 
 .hero-stats {
@@ -782,6 +794,11 @@ code {
   font-family: var(--font-mono);
   font-size: 0.74rem;
   color: var(--text-dim);
+}
+
+.android-req a {
+  color: var(--text-muted);
+  text-underline-offset: 2px;
 }
 
 /* Footer */

@@ -1,0 +1,11 @@
+{
+  "status": "coming_soon",
+  "version": null,
+  "buildNumber": null,
+  "tag": null,
+  "publishedAt": null,
+  "apkUrl": null,
+  "sha256": null,
+  "sizeBytes": null,
+  "releaseNotes": "Automated release builds via GitHub Actions are coming soon."
+}

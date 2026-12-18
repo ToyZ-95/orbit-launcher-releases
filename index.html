@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050507" />
+  <meta
+    name="description"
+    content="Orbit Launcher — A calm, ultra-customizable Android launcher with 23 clock styles, dynamic wallpaper theming, custom icon packs, spring physics, and instant universal search."
+  />
+  <meta property="og:title" content="Orbit Launcher — Minimal Surface. Maximum Control." />
+  <meta
+    property="og:description"
+    content="Sculpt every pixel of your Android home screen: 23 clock styles, dynamic color extraction, custom icon packs, typography controls, and instant universal search."
+  />
+  <meta property="og:image" content="assets/app-icon.png" />
+  <title>Orbit Launcher — Minimal Surface. Maximum Control.</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-orbit" aria-hidden="true">
+    <div class="glow glow-rose"></div>
+    <div class="glow glow-mint"></div>
+    <svg class="orbit-rings" viewBox="0 0 1200 1200" fill="none">
+      <circle cx="600" cy="600" r="280" stroke="url(#ringGrad)" stroke-width="1" stroke-dasharray="6 10" />
+      <circle cx="600" cy="600" r="430" stroke="url(#ringGrad2)" stroke-width="1" />
+      <circle cx="600" cy="600" r="560" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+      <defs>
+        <linearGradient id="ringGrad" x1="200" y1="200" x2="1000" y2="1000" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#F5A8C0" stop-opacity="0.35" />
+          <stop offset="50%" stop-color="#5CE1B8" stop-opacity="0.18" />
+          <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+        </linearGradient>
+        <linearGradient id="ringGrad2" x1="1000" y1="200" x2="200" y2="1000" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#5CE1B8" stop-opacity="0.22" />
+          <stop offset="100%" stop-color="#F5A8C0" stop-opacity="0.04" />
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Orbit Launcher Home">
+        <img
+          src="assets/app-icon.png"
+          alt="Orbit Launcher icon"
+          width="1024"
+          height="1024"
+          class="brand-icon"
+        />
+        <span class="brand-text">
+          <span class="brand-name">Orbit</span>
+          <span class="brand-tag">LAUNCHER</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#customize">Customize</a>
+        <a href="#walkthrough">Walkthrough</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#releases">Releases</a>
+      </nav>
+
+      <a
+        class="header-github"
+        href="https://github.com/ToyZ-95/orbit-launcher-releases"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+        </svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>ANDROID LAUNCHER • BUILT FOR DEEP CUSTOMIZATION</span>
+        </div>
+
+        <h1 class="hero-title">
+          Minimal surface.<br />
+          <span class="accent-gradient">Maximum control.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Orbit strips away home-screen clutter without locking you into one rigid look.
+          Dial in <strong>23 clock styles</strong>, extract live colors from your wallpaper,
+          swap third-party icon packs, tune weights and padding to the pixel, and find
+          anything in milliseconds.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            id="primary-cta"
+            class="btn btn-primary is-coming-soon"
+            href="#releases"
+            aria-disabled="true"
+          >
+            <span class="cta-dot" aria-hidden="true"></span>
+            <span id="primary-cta-label">APK Download • Coming Soon</span>
+          </a>
+
+          <a
+            class="btn btn-secondary"
+            href="https://github.com/ToyZ-95/orbit-launcher-releases"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>View Releases Repo</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <p id="release-meta-note" class="release-note">
+          First public signed APK &amp; in-app updater are launching soon via GitHub Releases.
+        </p>
+
+        <dl class="hero-stats">
+          <div class="stat-pill">
+            <dt>Clock Styles</dt>
+            <dd>23 Digital &amp; Analog</dd>
+          </div>
+          <div class="stat-pill">
+            <dt>Theming</dt>
+            <dd>12 Presets + Dynamic</dd>
+          </div>
+          <div class="stat-pill">
+            <dt>Typography</dt>
+            <dd>12 Fonts • W100–W900</dd>
+          </div>
+          <div class="stat-pill">
+            <dt>Motion</dt>
+            <dd>Spring Physics + Max Hz</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-stage">
+        <div class="phone-showcase">
+          <div class="phone-bezel">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <img
+              id="hero-preview-img"
+              src="assets/screenshots/home-screen.jpg"
+              alt="Orbit Launcher Home Screen with Niagara Stacked pink and white clock and clean favorite apps"
+              width="458"
+              height="1024"
+              fetchpriority="high"
+            />
+          </div>
+
+          <div class="hero-screen-switcher" role="group" aria-label="Quick screen preview">
+            <button
+              type="button"
+              class="switch-chip is-active"
+              data-hero-src="assets/screenshots/home-screen.jpg"
+              data-hero-alt="Orbit Launcher Home Screen with Niagara Stacked pink and white clock and clean favorite apps"
+            >
+              Home
+            </button>
+            <button
+              type="button"
+              class="switch-chip"
+              data-hero-src="assets/screenshots/clock-customization.jpg"
+              data-hero-alt="Orbit Clock Customization studio with live preview, alignment, size, and weight controls"
+            >
+              23 Clocks
+            </button>
+            <button
+              type="button"
+              class="switch-chip"
+              data-hero-src="assets/screenshots/app-drawer.jpg"
+              data-hero-alt="Orbit App Drawer with interactive A to Z wave alphabet rail"
+            >
+              A–Z Drawer
+            </button>
+            <button
+              type="button"
+              class="switch-chip"
+              data-hero-src="assets/screenshots/universal-search.jpg"
+              data-hero-alt="Orbit Universal Search with apps and instant quick actions"
+            >
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="customize" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">TAILOR EVERY PIXEL</span>
+        <h2>Calm on the surface. Deeply configurable underneath.</h2>
+        <p>
+          Most minimalist launchers make you choose between clean aesthetics and flexibility.
+          Orbit gives you a distraction-free home screen while letting you customize virtually every layer.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card">
+          <div class="bento-badge">01 • CLOCK STUDIO</div>
+          <h3>23 Clock Styles, Zero Compromise</h3>
+          <p>
+            Pick from Niagara Stacked, Digital Blocks, Material You, Nothing, Pixel, OnePlus,
+            iOS, Futurism, Metro, or 3 custom-painted analog clocks. Tune alignment, size
+            (<code>0.7×–1.3×</code>), weight (<code>W100–W900</code>), opacity, 12h/24h,
+            battery readout, and drag vertically right on the home screen.
+          </p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-badge">02 • ADAPTIVE COLOR</div>
+          <h3>Wallpaper-Aware Dynamic Theming</h3>
+          <p>
+            Choose from 12 curated presets or let Orbit extract <em>Vibrant</em>, <em>Muted</em>,
+            or <em>Deep</em> palettes directly from your wallpaper—plus custom accent pickers
+            and independent Home &amp; Drawer wallpaper opacity controls.
+          </p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-badge">03 • ICON FREEDOM</div>
+          <h3>Icon Packs &amp; Per-App Overrides</h3>
+          <p>
+            Discover and apply installed third-party Android icon packs, override individual
+            app or folder icons, scale Home and Drawer icons independently, or hide icons
+            completely for a pure typography setup.
+          </p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-badge">04 • TYPOGRAPHY &amp; SPACING</div>
+          <h3>Independent Font Weight &amp; Padding</h3>
+          <p>
+            Switch between 12 bundled Google Fonts and independently dial in Home and Drawer
+            font sizes, font weights (<code>100–900</code>), and horizontal inset padding to
+            match your thumb reach.
+          </p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-badge">05 • UNIVERSAL SEARCH</div>
+          <h3>One Bar for Apps, Contacts &amp; Tools</h3>
+          <p>
+            Fuzzy app matching, inline calculator &amp; unit converter, system settings deep
+            links, phone &amp; WhatsApp contacts (tap to chat, swipe right to call), Android
+            shortcuts, and instant in-app quick actions.
+          </p>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-badge">06 • FLUID MOTION</div>
+          <h3>Spring Physics &amp; Highest Refresh Rate</h3>
+          <p>
+            Driven by custom <code>OrbitSprings</code> physics with 4 selectable screen
+            transition styles, immersive status bar mode, Work &amp; Cloned profile support,
+            screen time chips, and forced maximum display refresh rate.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="walkthrough" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">INTERACTIVE TOUR</span>
+        <h2>Explore every screen inside Orbit</h2>
+        <p>
+          Select a module below to inspect how Orbit balances minimalist calm with granular settings.
+        </p>
+      </div>
+
+      <div class="tour-shell">
+        <div class="tour-tabs" role="tablist" aria-label="Orbit Launcher screens">
+          <button
+            type="button"
+            role="tab"
+            id="tab-home"
+            aria-selected="true"
+            aria-controls="tour-panel"
+            class="tour-tab is-active"
+            data-index="0"
+          >
+            <span class="tab-title">Home Screen</span>
+            <span class="tab-sub">Clock, greeting, favorites &amp; folders</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-clock"
+            aria-selected="false"
+            aria-controls="tour-panel"
+            class="tour-tab"
+            data-index="1"
+          >
+            <span class="tab-title">Clock Customization</span>
+            <span class="tab-sub">Live preview across 23 styles</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-folders"
+            aria-selected="false"
+            aria-controls="tour-panel"
+            class="tour-tab"
+            data-index="2"
+          >
+            <span class="tab-title">Favorites &amp; Folders</span>
+            <span class="tab-sub">Reorder apps &amp; build custom folders</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-drawer"
+            aria-selected="false"
+            aria-controls="tour-panel"
+            class="tour-tab"
+            data-index="3"
+          >
+            <span class="tab-title">A–Z Wave Drawer</span>
+            <span class="tab-sub">Haptic side rail &amp; instant sync</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-search"
+            aria-selected="false"
+            aria-controls="tour-panel"
+            class="tour-tab"
+            data-index="4"
+          >
+            <span class="tab-title">Universal Search</span>
+            <span class="tab-sub">Apps, settings &amp; quick actions</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-search-settings"
+            aria-selected="false"
+            aria-controls="tour-panel"
+            class="tour-tab"
+            data-index="5"
+          >
+            <span class="tab-title">Search Controls</span>
+            <span class="tab-sub">Tune sources &amp; result limits</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="tab-settings"
+            aria-selected="false"
+            aria-controls="tour-panel"
+            class="tour-tab"
+            data-index="6"
+          >
+            <span class="tab-title">Launcher Settings</span>
+            <span class="tab-sub">Searchable personalization hub</span>
+          </button>
+        </div>
+
+        <div
+          id="tour-panel"
+          class="tour-stage"
+          role="tabpanel"
+          aria-labelledby="tab-home"
+        >
+          <div class="tour-phone">
+            <img
+              id="tour-image"
+              src="assets/screenshots/home-screen.jpg"
+              alt="Orbit Launcher Home Screen"
+              width="458"
+              height="1024"
+            />
+          </div>
+          <div class="tour-details">
+            <span id="tour-tag" class="tour-tag">01 / 07 • HOME EXPERIENCE</span>
+            <h3 id="tour-title">Focus-First Home Screen</h3>
+            <p id="tour-desc">
+              Your wallpaper breathes behind an adaptive stacked clock, live battery &amp; date
+              chip, time-of-day greeting, and a clean vertical list of your favorite apps and
+              folders. Swipe up or left to launch the drawer; swipe down for notifications.
+            </p>
+            <ul id="tour-bullets" class="tour-bullets">
+              <li>Long-press clock to reposition vertically on home</li>
+              <li>Reorderable favorites and animated folder popups</li>
+              <li>Work profile &amp; cloned app disambiguation built in</li>
+            </ul>
+            <button type="button" id="tour-zoom-btn" class="btn-inline">
+              Inspect full-size screenshot ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container reveal">
+      <div class="section-head">
+        <span class="section-kicker">SCREENSHOT GALLERY</span>
+        <h2>Every angle, pixel-sharp</h2>
+        <p>Click any screen to open the full-resolution interactive viewer.</p>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <button type="button" class="gallery-card" data-gallery-index="0">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/home-screen.jpg"
+              alt="Home Screen showing Niagara Stacked clock and favorites"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">Home Screen</span>
+        </button>
+
+        <button type="button" class="gallery-card" data-gallery-index="1">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/clock-customization.jpg"
+              alt="Clock Customization with live preview and style selector"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">Clock Studio (23 Styles)</span>
+        </button>
+
+        <button type="button" class="gallery-card" data-gallery-index="2">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/favorites-and-folders.jpg"
+              alt="Edit Favorites and Create New Folder screen"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">Favorites &amp; Folders</span>
+        </button>
+
+        <button type="button" class="gallery-card" data-gallery-index="3">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/app-drawer.jpg"
+              alt="App Drawer with A to Z wave alphabet rail"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">A–Z Wave Drawer</span>
+        </button>
+
+        <button type="button" class="gallery-card" data-gallery-index="4">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/universal-search.jpg"
+              alt="Universal Search displaying apps and quick actions"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">Universal Search</span>
+        </button>
+
+        <button type="button" class="gallery-card" data-gallery-index="5">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/search-settings.jpg"
+              alt="Search Settings bottom sheet with result limit slider and toggles"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">Search Controls</span>
+        </button>
+
+        <button type="button" class="gallery-card" data-gallery-index="6">
+          <div class="gallery-frame">
+            <img
+              src="assets/screenshots/launcher-settings.jpg"
+              alt="Launcher Settings hub for personalization, layout, and behavior"
+              width="458"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="gallery-caption">Settings Hub</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="releases" class="section container reveal">
+      <div class="release-card">
+        <div class="release-card-content">
+          <div class="release-status-pill" id="release-status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="release-status-text">COMING SOON • CI/CD RELEASE PIPELINE IN PROGRESS</span>
+          </div>
+          <h2 id="release-heading">Public Releases &amp; Self-Updating Builds</h2>
+          <p id="release-description">
+            Signed Android APKs will be published directly to
+            <a
+              href="https://github.com/ToyZ-95/orbit-launcher-releases"
+              target="_blank"
+              rel="noopener noreferrer"
+              >ToyZ-95/orbit-launcher-releases</a
+            >
+            on every release tag—with SHA-256 checksums and built-in in-app updates so your
+            launcher stays current automatically.
+          </p>
+
+          <div id="release-details-row" class="release-meta-grid" hidden>
+            <div class="meta-box">
+              <span class="meta-label">Version</span>
+              <strong id="meta-version">—</strong>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">APK Size</span>
+              <strong id="meta-size">—</strong>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label">SHA-256</span>
+              <code id="meta-sha">—</code>
+            </div>
+          </div>
+        </div>
+
+        <div class="release-card-actions">
+          <a
+            id="release-download-btn"
+            class="btn btn-primary is-coming-soon"
+            href="https://github.com/ToyZ-95/orbit-launcher-releases"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span id="release-download-label">Coming Soon — Star on GitHub</span>
+          </a>
+          <span class="android-req">Requires Android 8.0+ • Signed Universal APK</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/app-icon.png"
+          alt="Orbit Launcher"
+          width="1024"
+          height="1024"
+          class="footer-icon"
+        />
+        <span>Orbit Launcher</span>
+      </div>
+      <p class="footer-copy">
+        Minimal surface. Maximum control. Hosted on
+        <a
+          href="https://github.com/ToyZ-95/orbit-launcher-releases"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub Releases</a
+        >.
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-surface">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption" class="lightbox-caption">Screenshot</span>
+        <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">
+          ✕
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" id="lightbox-prev" class="lightbox-nav" aria-label="Previous screenshot">
+          ‹
+        </button>
+        <img
+          id="lightbox-img"
+          src="assets/screenshots/home-screen.jpg"
+          alt="Full resolution Orbit Launcher screenshot"
+          width="458"
+          height="1024"
+        />
+        <button type="button" id="lightbox-next" class="lightbox-nav" aria-label="Next screenshot">
+          ›
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

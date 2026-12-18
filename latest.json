@@ -1,11 +1,33 @@
 {
-  "status": "coming_soon",
-  "version": null,
-  "buildNumber": null,
-  "tag": null,
-  "publishedAt": null,
-  "apkUrl": null,
-  "sha256": null,
-  "sizeBytes": null,
-  "releaseNotes": "Automated release builds via GitHub Actions are coming soon."
+  "status": "available",
+  "version": "1.0.0",
+  "buildNumber": 1,
+  "tag": "v1.0.0+1",
+  "publishedAt": "2026-12-18T10:25:18Z",
+  "defaultAbi": "arm64-v8a",
+  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.0+1/orbit-launcher-v1.0.0-arm64-v8a.apk",
+  "sha256": "a6e3c7c67240676bb097509d34e740bc53f1930ab925b52fdab1848817eea0a9",
+  "sizeBytes": 22221760,
+  "apks": {
+    "arm64-v8a": {
+      "fileName": "orbit-launcher-v1.0.0-arm64-v8a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.0+1/orbit-launcher-v1.0.0-arm64-v8a.apk",
+      "sha256": "a6e3c7c67240676bb097509d34e740bc53f1930ab925b52fdab1848817eea0a9",
+      "sizeBytes": 22221760
+    },
+    "armeabi-v7a": {
+      "fileName": "orbit-launcher-v1.0.0-armeabi-v7a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.0+1/orbit-launcher-v1.0.0-armeabi-v7a.apk",
+      "sha256": "382a74f800cf523b5386708ad00de87e41884af9c81831639a31c7661be4c3d6",
+      "sizeBytes": 19745164
+    },
+    "x86_64": {
+      "fileName": "orbit-launcher-v1.0.0-x86_64.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.0+1/orbit-launcher-v1.0.0-x86_64.apk",
+      "sha256": "51369d32a6e7e65010534e67e6f9f3bbd530a8cb8b783f3af70c961a69f65f11",
+      "sizeBytes": 23771068
+    }
+  },
+  "releaseNotes": "- Initial public release of Orbit Launcher.",
+  "minSupportedBuild": 1
 }

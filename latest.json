@@ -1,33 +1,33 @@
 {
   "status": "available",
-  "version": "1.0.4",
-  "buildNumber": 5,
-  "tag": "v1.0.4+5",
-  "publishedAt": "2026-12-21T10:34:29Z",
+  "version": "1.0.5",
+  "buildNumber": 6,
+  "tag": "v1.0.5+6",
+  "publishedAt": "2026-12-21T14:28:29Z",
   "defaultAbi": "arm64-v8a",
-  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.4+5/orbit-launcher-v1.0.4-arm64-v8a.apk",
-  "sha256": "3907912d7a5f03606b973b7953321898bf0999aa49f4a03e63de329c1cbbe99f",
-  "sizeBytes": 23866912,
+  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.5+6/orbit-launcher-v1.0.5-arm64-v8a.apk",
+  "sha256": "3846983732ddabf8f21aa897f0c64d4dfa3a4a430275481c1a4522300e795c73",
+  "sizeBytes": 24064560,
   "apks": {
     "arm64-v8a": {
-      "fileName": "orbit-launcher-v1.0.4-arm64-v8a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.4+5/orbit-launcher-v1.0.4-arm64-v8a.apk",
-      "sha256": "3907912d7a5f03606b973b7953321898bf0999aa49f4a03e63de329c1cbbe99f",
-      "sizeBytes": 23866912
+      "fileName": "orbit-launcher-v1.0.5-arm64-v8a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.5+6/orbit-launcher-v1.0.5-arm64-v8a.apk",
+      "sha256": "3846983732ddabf8f21aa897f0c64d4dfa3a4a430275481c1a4522300e795c73",
+      "sizeBytes": 24064560
     },
     "armeabi-v7a": {
-      "fileName": "orbit-launcher-v1.0.4-armeabi-v7a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.4+5/orbit-launcher-v1.0.4-armeabi-v7a.apk",
-      "sha256": "0b2620ca39516326e446b4f38bc37946d32981a428fdcb599599503f7114d53e",
-      "sizeBytes": 21406696
+      "fileName": "orbit-launcher-v1.0.5-armeabi-v7a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.5+6/orbit-launcher-v1.0.5-armeabi-v7a.apk",
+      "sha256": "ac6c04151d1dde4d32390add5935637b2c43f02d34dff65671c973987ce39ae9",
+      "sizeBytes": 21637116
     },
     "x86_64": {
-      "fileName": "orbit-launcher-v1.0.4-x86_64.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.4+5/orbit-launcher-v1.0.4-x86_64.apk",
-      "sha256": "71cc6a57bad02c2db15b8e0a752b60fd1a4e51339ab1d152d66e811d589188ad",
-      "sizeBytes": 25416216
+      "fileName": "orbit-launcher-v1.0.5-x86_64.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.5+6/orbit-launcher-v1.0.5-x86_64.apk",
+      "sha256": "cb860d80c2dd175b92fcb3fa724cf01c9e79f7c6faa68ac5ba42aedd90d17c3b",
+      "sizeBytes": 25613868
     }
   },
-  "releaseNotes": "- chore: bump version to 1.0.4+5 (25eed9a)\n- fix: check for updates on every return home, not only at launch (f7cd333)\n- chore: bump version to 1.0.3+4 (5a7ffb4)",
+  "releaseNotes": "- chore: bump version to 1.0.5+6 (858276b)\n- feat: crisp, lightweight motion for search results (4f0a24c)\n- feat: smoother drawer, cleaner home options and smarter search (35acafd)\n- Update features.md (06efa9a)",
   "minSupportedBuild": 1
 }

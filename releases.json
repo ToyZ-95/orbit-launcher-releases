@@ -1,6 +1,39 @@
 [
   {
     "status": "available",
+    "version": "1.0.3",
+    "buildNumber": 4,
+    "tag": "v1.0.3+4",
+    "publishedAt": "2026-12-21T09:41:02Z",
+    "defaultAbi": "arm64-v8a",
+    "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-arm64-v8a.apk",
+    "sha256": "a6d7eadba03bb5080bc1ca0f193f80ef73b051bd12ad1e58e93b77c49dbde062",
+    "sizeBytes": 23866912,
+    "apks": {
+      "arm64-v8a": {
+        "fileName": "orbit-launcher-v1.0.3-arm64-v8a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-arm64-v8a.apk",
+        "sha256": "a6d7eadba03bb5080bc1ca0f193f80ef73b051bd12ad1e58e93b77c49dbde062",
+        "sizeBytes": 23866912
+      },
+      "armeabi-v7a": {
+        "fileName": "orbit-launcher-v1.0.3-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-armeabi-v7a.apk",
+        "sha256": "eecd111e065751b9cdde9fd1ca914d8267f14671897e1d6ed9a22aff9bd50323",
+        "sizeBytes": 21406700
+      },
+      "x86_64": {
+        "fileName": "orbit-launcher-v1.0.3-x86_64.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-x86_64.apk",
+        "sha256": "56ae77833ee95c22b1bf4aeddfb9768b6b520c35294572add9585e8d3b623d2b",
+        "sizeBytes": 25416220
+      }
+    },
+    "releaseNotes": "- feat: bundle Outfit and Inter fonts (7603941)\n- perf: cut launcher battery use; remove battery display from clock (8f2cb3d)",
+    "minSupportedBuild": 1
+  },
+  {
+    "status": "available",
     "version": "1.0.2",
     "buildNumber": 3,
     "tag": "v1.0.2+3",

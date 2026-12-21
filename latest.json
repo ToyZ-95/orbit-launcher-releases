@@ -1,33 +1,33 @@
 {
   "status": "available",
-  "version": "1.0.2",
-  "buildNumber": 3,
-  "tag": "v1.0.2+3",
-  "publishedAt": "2026-12-21T07:28:00Z",
+  "version": "1.0.3",
+  "buildNumber": 4,
+  "tag": "v1.0.3+4",
+  "publishedAt": "2026-12-21T09:41:02Z",
   "defaultAbi": "arm64-v8a",
-  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.2+3/orbit-launcher-v1.0.2-arm64-v8a.apk",
-  "sha256": "fa4b31ba48cbcb88e28bd6b42874300dcff6cf14461e3c289618b96c3406ebf9",
-  "sizeBytes": 22223128,
+  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-arm64-v8a.apk",
+  "sha256": "a6d7eadba03bb5080bc1ca0f193f80ef73b051bd12ad1e58e93b77c49dbde062",
+  "sizeBytes": 23866912,
   "apks": {
     "arm64-v8a": {
-      "fileName": "orbit-launcher-v1.0.2-arm64-v8a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.2+3/orbit-launcher-v1.0.2-arm64-v8a.apk",
-      "sha256": "fa4b31ba48cbcb88e28bd6b42874300dcff6cf14461e3c289618b96c3406ebf9",
-      "sizeBytes": 22223128
+      "fileName": "orbit-launcher-v1.0.3-arm64-v8a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-arm64-v8a.apk",
+      "sha256": "a6d7eadba03bb5080bc1ca0f193f80ef73b051bd12ad1e58e93b77c49dbde062",
+      "sizeBytes": 23866912
     },
     "armeabi-v7a": {
-      "fileName": "orbit-launcher-v1.0.2-armeabi-v7a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.2+3/orbit-launcher-v1.0.2-armeabi-v7a.apk",
-      "sha256": "645d30e7ce50b93938cd68916dc2dd20a15022432fc824a2b3d9978bb9f3b545",
-      "sizeBytes": 19746532
+      "fileName": "orbit-launcher-v1.0.3-armeabi-v7a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-armeabi-v7a.apk",
+      "sha256": "eecd111e065751b9cdde9fd1ca914d8267f14671897e1d6ed9a22aff9bd50323",
+      "sizeBytes": 21406700
     },
     "x86_64": {
-      "fileName": "orbit-launcher-v1.0.2-x86_64.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.2+3/orbit-launcher-v1.0.2-x86_64.apk",
-      "sha256": "09db8a8f4e9aba9f5017bfef812c3e9977d642c2283cd46b25bbe5e1ebd08e97",
-      "sizeBytes": 23772436
+      "fileName": "orbit-launcher-v1.0.3-x86_64.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.3+4/orbit-launcher-v1.0.3-x86_64.apk",
+      "sha256": "56ae77833ee95c22b1bf4aeddfb9768b6b520c35294572add9585e8d3b623d2b",
+      "sizeBytes": 25416220
     }
   },
-  "releaseNotes": "- chore: bump version to 1.0.2+3 (0ca48f7)\n- feat: scale-out removal animation and animated reappear on Undo (b2cdbed)\n- feat: faster, safer app loading; live-save favorites; folder empty state (475e6e6)\n- feat: battery & performance screen, overlay toast replacing snackbars (93edd9c)\n- fix: pull-down close only from top, hide hidden apps on home, default clock tap (63bb99e)\n- feat: clock actions, drawer pull-down close, battery improvements (be3f541)\n- feat: search ranking, removal animations, folder app menu, letter bubble animation (0389b07)\n- chore: bump version to 1.0.1+2 (ace3451)",
+  "releaseNotes": "- feat: bundle Outfit and Inter fonts (7603941)\n- perf: cut launcher battery use; remove battery display from clock (8f2cb3d)",
   "minSupportedBuild": 1
 }

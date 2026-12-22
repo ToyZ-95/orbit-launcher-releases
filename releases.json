@@ -1,6 +1,39 @@
 [
   {
     "status": "available",
+    "version": "1.0.8",
+    "buildNumber": 9,
+    "tag": "v1.0.8+9",
+    "publishedAt": "2026-12-22T14:22:12Z",
+    "defaultAbi": "arm64-v8a",
+    "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.8+9/orbit-launcher-v1.0.8-arm64-v8a.apk",
+    "sha256": "818ffff048f71017b1c80e80f5380c88210ee859dc4175de75ff1eb52f609303",
+    "sizeBytes": 24676820,
+    "apks": {
+      "arm64-v8a": {
+        "fileName": "orbit-launcher-v1.0.8-arm64-v8a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.8+9/orbit-launcher-v1.0.8-arm64-v8a.apk",
+        "sha256": "818ffff048f71017b1c80e80f5380c88210ee859dc4175de75ff1eb52f609303",
+        "sizeBytes": 24676820
+      },
+      "armeabi-v7a": {
+        "fileName": "orbit-launcher-v1.0.8-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.8+9/orbit-launcher-v1.0.8-armeabi-v7a.apk",
+        "sha256": "1dd1f95df3324e21092065ca05f5b321f2233d1823a376d715370b217e0a36f1",
+        "sizeBytes": 22331296
+      },
+      "x86_64": {
+        "fileName": "orbit-launcher-v1.0.8-x86_64.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.8+9/orbit-launcher-v1.0.8-x86_64.apk",
+        "sha256": "b4fcb3277ea331fd08585a294a4877d78dc8b3237c62e6f69b844eb3696dbe9a",
+        "sizeBytes": 26226128
+      }
+    },
+    "releaseNotes": "- chore: bump version to 1.0.8+9 (3c8e339)\n- fix: keep the last A-Z letters at the end of the list (09a06e6)\n- feat: Today page, one global search and widget page options (568a45c)",
+    "minSupportedBuild": 1
+  },
+  {
+    "status": "available",
     "version": "1.0.7",
     "buildNumber": 8,
     "tag": "v1.0.7+8",

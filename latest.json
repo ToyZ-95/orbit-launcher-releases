@@ -1,33 +1,33 @@
 {
   "status": "available",
-  "version": "1.0.9",
-  "buildNumber": 10,
-  "tag": "v1.0.9+10",
-  "publishedAt": "2026-12-22T18:52:49Z",
+  "version": "1.0.10",
+  "buildNumber": 11,
+  "tag": "v1.0.10+11",
+  "publishedAt": "2026-12-23T05:52:33Z",
   "defaultAbi": "arm64-v8a",
-  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.9+10/orbit-launcher-v1.0.9-arm64-v8a.apk",
-  "sha256": "19908c30556db56a094322c44726b5748a8be89437ad61c9ace5eeccd3f74649",
-  "sizeBytes": 24759352,
+  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.10+11/orbit-launcher-v1.0.10-arm64-v8a.apk",
+  "sha256": "0b1f27c2e6550b0a72e0fd7f297061126a4c615ead18de22a8a77f9c136bc563",
+  "sizeBytes": 24824884,
   "apks": {
     "arm64-v8a": {
-      "fileName": "orbit-launcher-v1.0.9-arm64-v8a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.9+10/orbit-launcher-v1.0.9-arm64-v8a.apk",
-      "sha256": "19908c30556db56a094322c44726b5748a8be89437ad61c9ace5eeccd3f74649",
-      "sizeBytes": 24759352
+      "fileName": "orbit-launcher-v1.0.10-arm64-v8a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.10+11/orbit-launcher-v1.0.10-arm64-v8a.apk",
+      "sha256": "0b1f27c2e6550b0a72e0fd7f297061126a4c615ead18de22a8a77f9c136bc563",
+      "sizeBytes": 24824884
     },
     "armeabi-v7a": {
-      "fileName": "orbit-launcher-v1.0.9-armeabi-v7a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.9+10/orbit-launcher-v1.0.9-armeabi-v7a.apk",
-      "sha256": "95e3f369c50056f285d76f08bb502eb543ccbf9e6e526b2a512011cfeb300d64",
-      "sizeBytes": 22397444
+      "fileName": "orbit-launcher-v1.0.10-armeabi-v7a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.10+11/orbit-launcher-v1.0.10-armeabi-v7a.apk",
+      "sha256": "35f5a6b740a6a7cc313d836de35db3675f6102c9c008e9e7c6585b1f08b49043",
+      "sizeBytes": 22462976
     },
     "x86_64": {
-      "fileName": "orbit-launcher-v1.0.9-x86_64.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.9+10/orbit-launcher-v1.0.9-x86_64.apk",
-      "sha256": "274df270bcfcde93a3e48a56884bd1128457c3e550bbe8f26c5737f07232632c",
-      "sizeBytes": 26308660
+      "fileName": "orbit-launcher-v1.0.10-x86_64.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.10+11/orbit-launcher-v1.0.10-x86_64.apk",
+      "sha256": "d922d8057ee796f2f54d245d5e76218cab107e2fc2d5ef4bf16231506014278b",
+      "sizeBytes": 26374192
     }
   },
-  "releaseNotes": "- chore: bump version to 1.0.9+10 (59656c3)\n- feat: new theme presets, kept notifications and expandable Today cards (0536c0d)\n- fix: long-press menus are no longer gray on light themes (f06ac91)\n- perf: redraw screen time chips only when the numbers change (2a2c85d)\n- feat: free widget placement, drawer animations and combined news (29e840e)",
+  "releaseNotes": "- chore: bump version to 1.0.10+11 (f1bae3e)\n- feat: news with images and full screens for news and notifications (3879e53)\n- feat: search opens and closes like the app drawer, and closing screens take no taps (be7fd4a)\n- fix: search is no longer blank on theme presets (d16987b)\n- docs: update features for v1.0.9 (0dbbd7e)",
   "minSupportedBuild": 1
 }

@@ -1,6 +1,39 @@
 [
   {
     "status": "available",
+    "version": "1.0.17",
+    "buildNumber": 18,
+    "tag": "v1.0.17+18",
+    "publishedAt": "2026-12-26T11:56:23Z",
+    "defaultAbi": "arm64-v8a",
+    "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-arm64-v8a.apk",
+    "sha256": "c230bd5bacd34fe5fad07295b7ea69686d28da0a794103ab28a9aa92b5c94d2d",
+    "sizeBytes": 26660455,
+    "apks": {
+      "arm64-v8a": {
+        "fileName": "orbit-launcher-v1.0.17-arm64-v8a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-arm64-v8a.apk",
+        "sha256": "c230bd5bacd34fe5fad07295b7ea69686d28da0a794103ab28a9aa92b5c94d2d",
+        "sizeBytes": 26660455
+      },
+      "armeabi-v7a": {
+        "fileName": "orbit-launcher-v1.0.17-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-armeabi-v7a.apk",
+        "sha256": "1fade895d63a58bb94cd0478f68f7b88a0331237cfa6c888fc2243a5bb998579",
+        "sizeBytes": 24429619
+      },
+      "x86_64": {
+        "fileName": "orbit-launcher-v1.0.17-x86_64.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-x86_64.apk",
+        "sha256": "76a0faf116a984f9137bf5203a332f3961e475bc91a7dba33c9fe04e865348d3",
+        "sizeBytes": 28275299
+      }
+    },
+    "releaseNotes": "- chore: bump version to 1.0.17+18 (73e32d1)\n- feat: tiles reach the sides of the screen, and Home Setups swipes smoothly (3040fb5)",
+    "minSupportedBuild": 1
+  },
+  {
+    "status": "available",
     "version": "1.0.16",
     "buildNumber": 17,
     "tag": "v1.0.16+17",

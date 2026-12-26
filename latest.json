@@ -1,33 +1,33 @@
 {
   "status": "available",
-  "version": "1.0.16",
-  "buildNumber": 17,
-  "tag": "v1.0.16+17",
-  "publishedAt": "2026-12-26T11:05:53Z",
+  "version": "1.0.17",
+  "buildNumber": 18,
+  "tag": "v1.0.17+18",
+  "publishedAt": "2026-12-26T11:56:23Z",
   "defaultAbi": "arm64-v8a",
-  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.16+17/orbit-launcher-v1.0.16-arm64-v8a.apk",
-  "sha256": "fc32f7ab4706ff44d918cd174ebf8e664f5d4d7226bdb999f99df740884b3a71",
-  "sizeBytes": 26660451,
+  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-arm64-v8a.apk",
+  "sha256": "c230bd5bacd34fe5fad07295b7ea69686d28da0a794103ab28a9aa92b5c94d2d",
+  "sizeBytes": 26660455,
   "apks": {
     "arm64-v8a": {
-      "fileName": "orbit-launcher-v1.0.16-arm64-v8a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.16+17/orbit-launcher-v1.0.16-arm64-v8a.apk",
-      "sha256": "fc32f7ab4706ff44d918cd174ebf8e664f5d4d7226bdb999f99df740884b3a71",
-      "sizeBytes": 26660451
+      "fileName": "orbit-launcher-v1.0.17-arm64-v8a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-arm64-v8a.apk",
+      "sha256": "c230bd5bacd34fe5fad07295b7ea69686d28da0a794103ab28a9aa92b5c94d2d",
+      "sizeBytes": 26660455
     },
     "armeabi-v7a": {
-      "fileName": "orbit-launcher-v1.0.16-armeabi-v7a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.16+17/orbit-launcher-v1.0.16-armeabi-v7a.apk",
-      "sha256": "e13feb7d6f10e92c504aca8b7a3d1ff40c2ea4edff26070f54fe07e41fce7d73",
-      "sizeBytes": 24413231
+      "fileName": "orbit-launcher-v1.0.17-armeabi-v7a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-armeabi-v7a.apk",
+      "sha256": "1fade895d63a58bb94cd0478f68f7b88a0331237cfa6c888fc2243a5bb998579",
+      "sizeBytes": 24429619
     },
     "x86_64": {
-      "fileName": "orbit-launcher-v1.0.16-x86_64.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.16+17/orbit-launcher-v1.0.16-x86_64.apk",
-      "sha256": "4950f2e8d286eb90ff04af2142718a407b43e297b866e6a828e04c1a51b3edfc",
-      "sizeBytes": 28275295
+      "fileName": "orbit-launcher-v1.0.17-x86_64.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.17+18/orbit-launcher-v1.0.17-x86_64.apk",
+      "sha256": "76a0faf116a984f9137bf5203a332f3961e475bc91a7dba33c9fe04e865348d3",
+      "sizeBytes": 28275299
     }
   },
-  "releaseNotes": "- chore: bump version to 1.0.16+17 (af213c7)\n- feat: 30 ready-made homes with painted wallpapers, live tiles, focus mode, paper looks, streaks and alignment lines - Home Setups: 30 homes in seven groups, shown with the user's own apps, and   one can be picked while getting started. The preview grows into the new home - Eight of them come with a wallpaper Orbit paints at the screen's size - Homes can be saved, written to a file and gone back to, each with its own   accent color - Live tiles for apps, events, music, photos, battery, streaks and to-dos - Orbit's own widgets, new clock styles, a focus mode and paper looks - Quotes come from Wikiquote, with a switch to keep to Orbit's own - Thin lines show what a dragged box is level with - The search bar can be added from the widget picker - The clock no longer greets - fix: a name in a list home that is dragged in line with the others lands   there, and not a column beside them (20efb94)",
+  "releaseNotes": "- chore: bump version to 1.0.17+18 (73e32d1)\n- feat: tiles reach the sides of the screen, and Home Setups swipes smoothly (3040fb5)",
   "minSupportedBuild": 1
 }

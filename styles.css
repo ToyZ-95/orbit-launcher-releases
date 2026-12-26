@@ -1,10 +1,10 @@
 /* The page wears the colors of the home in the middle of the row:
    --bg, --ink, --accent and --on-accent are set from it in app.js. */
 :root {
-  --bg: #1a2644;
-  --ink: #f5f2fa;
-  --accent: #f0b8ee;
-  --on-accent: #2b1a2a;
+  --bg: #0d1124;
+  --ink: #f3f1ea;
+  --accent: #e6cf7a;
+  --on-accent: #2a2208;
   --soft: color-mix(in srgb, var(--ink) 76%, var(--bg));
   --line: color-mix(in srgb, var(--ink) 18%, transparent);
   --panel: color-mix(in srgb, var(--ink) 7%, transparent);

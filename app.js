@@ -118,6 +118,45 @@ async function loadRelease() {
   }
 }
 
+/** How often the APKs were downloaded, all versions together. */
+async function countDownloads() {
+  const KEY = 'orbit_downloads';
+  try {
+    const kept = JSON.parse(localStorage.getItem(KEY));
+    if (Date.now() - kept.at < 5 * 60 * 1000) return kept.count;
+  } catch {
+    // Nothing kept yet, or no storage.
+  }
+  let count = 0;
+  for (let page = 1; ; page++) {
+    const response = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${page}`);
+    if (!response.ok) return null;
+    const releases = await response.json();
+    for (const release of releases) {
+      for (const asset of release.assets) {
+        if (asset.name.endsWith('.apk')) count += asset.download_count;
+      }
+    }
+    if (releases.length < 100) break;
+  }
+  try {
+    localStorage.setItem(KEY, JSON.stringify({ count, at: Date.now() }));
+  } catch {
+    // It is asked for again next time.
+  }
+  return count;
+}
+
+async function showDownloads() {
+  const count = await countDownloads().catch(() => null);
+  if (!count) return;
+  document.querySelectorAll('.js-count').forEach((p) => {
+    p.textContent = `${count.toLocaleString('en')} download${count === 1 ? '' : 's'} so far`;
+    p.hidden = false;
+  });
+}
+
 initHomes();
 initDock();
+showDownloads();
 loadRelease();

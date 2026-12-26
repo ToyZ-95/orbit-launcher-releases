@@ -60,6 +60,7 @@ h2 { font-size: clamp(1.9rem, 7.6vw, 3rem); line-height: 1.08; }
 .hero-text { max-width: 1240px; margin: 0 auto; padding: 20px var(--edge) 0; }
 .hero-text p { max-width: 34em; margin: 16px 0 20px; color: var(--soft); }
 .hero-text .meta { margin: 10px 0 0; }
+.hero-text .meta + .meta { margin-top: 2px; }
 
 .button {
   display: inline-flex;
@@ -175,6 +176,7 @@ kbd {
 .download { display: grid; gap: 28px; }
 .download .button { margin-top: 18px; }
 .download .meta { margin-top: 10px; }
+.download .js-count { margin-top: 2px; }
 .download .meta a { display: inline-block; padding: 10px 0; }
 .download ol { padding: 0; list-style: none; counter-reset: step; display: grid; gap: 16px; }
 .download li { counter-increment: step; display: grid; grid-template-columns: 34px 1fr; align-items: baseline; }

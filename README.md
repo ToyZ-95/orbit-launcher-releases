@@ -31,6 +31,7 @@
 
 **Homes**
 - Four ready-made homes, Metro Tiles, Minimal Text, Minimal Grid and Wide Grid, shown with your own apps before you use one; your theme and wallpaper stay
+- Coming in the next version: Side Rail, Words with a clock that says the time, and widget stacks that flip like cards
 - Undo it at once, or go back to your previous home later in one tap
 - Save the homes you make, or keep them in a file
 - Homes can take turns by time and weekday, and be shared as a picture

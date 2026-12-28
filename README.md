@@ -22,9 +22,7 @@
 <p align="center">
   <img src="assets/homes/metro-tiles.webp" width="19%" alt="Metro Tiles">
   <img src="assets/homes/minimal-text.webp" width="19%" alt="Minimal Text">
-  <img src="assets/homes/habits.webp" width="19%" alt="A home of streaks">
   <img src="assets/homes/contributions.webp" width="19%" alt="A home with a streak graph, a timer and to-dos">
-  <img src="assets/homes/bento.webp" width="19%" alt="A home of small boxes">
 </p>
 
 ## What it does

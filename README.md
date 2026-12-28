@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ToyZ-95/orbit-launcher-releases/releases"><img src="https://img.shields.io/github/downloads/ToyZ-95/orbit-launcher-releases/total?style=for-the-badge&amp;label=downloads&amp;labelColor=0d1124&amp;color=e6cf7a" height="36" alt="Total downloads"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ToyZ-95/orbit-launcher-releases/releases/latest"><b>Download the latest version</b></a>
   &nbsp;·&nbsp;
   <a href="https://toyz-95.github.io/orbit-launcher-releases/">Website</a>

@@ -151,7 +151,8 @@ async function showDownloads() {
   const count = await countDownloads().catch(() => null);
   if (!count) return;
   document.querySelectorAll('.js-count').forEach((p) => {
-    p.textContent = `${count.toLocaleString('en')} download${count === 1 ? '' : 's'} so far`;
+    p.querySelector('strong').textContent = count.toLocaleString('en');
+    p.querySelector('span').textContent = `download${count === 1 ? '' : 's'} so far`;
     p.hidden = false;
   });
 }

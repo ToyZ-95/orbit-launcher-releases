@@ -5,8 +5,8 @@
 <h1 align="center">Orbit Launcher</h1>
 
 <p align="center">
-  An Android launcher with 42 ready-made homes.<br>
-  Pick one you like, then move, resize or swap anything on it.
+  An Android launcher with a home you arrange your way.<br>
+  Start from color tiles or plain text, then move, resize or swap anything.
 </p>
 
 <p align="center">
@@ -20,25 +20,25 @@
 </p>
 
 <p align="center">
-  <img src="assets/homes/moonrise.webp" width="19%" alt="Moonrise">
-  <img src="assets/homes/mixtape.webp" width="19%" alt="Mixtape">
-  <img src="assets/homes/live-start.webp" width="19%" alt="Live Start">
-  <img src="assets/homes/greenhouse.webp" width="19%" alt="Greenhouse">
-  <img src="assets/homes/aquarium.webp" width="19%" alt="Aquarium">
+  <img src="assets/homes/metro-tiles.webp" width="19%" alt="Metro Tiles">
+  <img src="assets/homes/minimal-text.webp" width="19%" alt="Minimal Text">
+  <img src="assets/homes/habits.webp" width="19%" alt="A home of streaks">
+  <img src="assets/homes/contributions.webp" width="19%" alt="A home with a streak graph, a timer and to-dos">
+  <img src="assets/homes/bento.webp" width="19%" alt="A home of small boxes">
 </p>
 
 ## What it does
 
 **Homes**
-- 42 ready-made homes, from live tiles to plain text, shown with your own apps before you pick one
-- Many of them bring a wallpaper that Orbit paints at your screen's size
-- Save the homes you make, go back to earlier ones, or keep them in a file
+- Two ready-made homes, Metro Tiles and Minimal Text, shown with your own apps before you use one; your theme and wallpaper stay
+- Undo it at once, or go back to your previous home later in one tap
+- Save the homes you make, or keep them in a file
 - Homes can take turns by time and weekday, and be shared as a picture
 
 **Your layout**
 - Clock, search bar, apps, folders and widgets sit on one grid; drag and resize any of them
 - Lines show what a box is level with while you move it
-- Live tiles, widget stacks, and 24 widgets of Orbit's own next to all your others
+- Tiles for apps, folders, search and widgets, widget stacks, and 18 widgets of Orbit's own next to all your others
 - Tiles can blend from one color into another, each by itself or all together
 - Edge to edge: tiles reach every side of the screen
 
@@ -56,7 +56,7 @@
 **Your look**
 - 11 clock styles, 24 themes, and colors taken from your wallpaper
 - 47 fonts, or your own TTF and OTF files
-- Icon packs, icon shapes and colors, and a paper look
+- Icon packs, icon shapes and colors
 
 <p align="center">
   <img src="assets/screens/align.webp" width="19%" alt="Moving a box on home">

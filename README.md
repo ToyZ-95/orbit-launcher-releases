@@ -30,8 +30,7 @@
 ## What it does
 
 **Homes**
-- Four ready-made homes, Metro Tiles, Minimal Text, Minimal Grid and Wide Grid, shown with your own apps before you use one; your theme and wallpaper stay
-- Coming in the next version: Side Rail, Words with a clock that says the time, and widget stacks that flip like cards
+- Six ready-made homes, Metro Tiles, Minimal Text, Minimal Grid, Wide Grid, Side Rail and Words, shown with your own apps before you use one; your theme and wallpaper stay
 - Undo it at once, or go back to your previous home later in one tap
 - Save the homes you make, or keep them in a file
 - Homes can take turns by time and weekday, and be shared as a picture
@@ -39,7 +38,7 @@
 **Your layout**
 - Clock, search bar, apps, folders and widgets sit on one grid; drag and resize any of them
 - Lines show what a box is level with while you move it
-- Tiles for apps, folders, search and widgets, widget stacks, and 18 widgets of Orbit's own next to all your others
+- Tiles for apps, folders, search and widgets, widget stacks that slide or flip, and 18 widgets of Orbit's own next to all your others
 - Tiles can blend from one color into another, each by itself or all together
 - Edge to edge: tiles reach every side of the screen
 
@@ -55,7 +54,7 @@
 - Streaks for the things you want to keep up, with check-ins, rest days and a graph of the last year
 
 **Your look**
-- 11 clock styles, 24 themes, and colors taken from your wallpaper
+- 12 clock styles, 24 themes, and colors taken from your wallpaper
 - 47 fonts, or your own TTF and OTF files
 - Icon packs, icon shapes and colors
 

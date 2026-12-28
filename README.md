@@ -6,7 +6,7 @@
 
 <p align="center">
   An Android launcher with a home you arrange your way.<br>
-  Start from color tiles or plain text, then move, resize or swap anything.
+  Start from color tiles, a plain grid or just text, then move, resize or swap anything.
 </p>
 
 <p align="center">
@@ -22,13 +22,15 @@
 <p align="center">
   <img src="assets/homes/metro-tiles.webp" width="19%" alt="Metro Tiles">
   <img src="assets/homes/minimal-text.webp" width="19%" alt="Minimal Text">
+  <img src="assets/homes/minimal-grid.webp" width="19%" alt="Minimal Grid">
+  <img src="assets/homes/wide-grid.webp" width="19%" alt="Wide Grid">
   <img src="assets/homes/contributions.webp" width="19%" alt="A home with a streak graph, a timer and to-dos">
 </p>
 
 ## What it does
 
 **Homes**
-- Two ready-made homes, Metro Tiles and Minimal Text, shown with your own apps before you use one; your theme and wallpaper stay
+- Four ready-made homes, Metro Tiles, Minimal Text, Minimal Grid and Wide Grid, shown with your own apps before you use one; your theme and wallpaper stay
 - Undo it at once, or go back to your previous home later in one tap
 - Save the homes you make, or keep them in a file
 - Homes can take turns by time and weekday, and be shared as a picture

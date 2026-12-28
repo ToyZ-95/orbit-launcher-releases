@@ -30,13 +30,14 @@
 ## What it does
 
 **Homes**
-- Six ready-made homes, Metro Tiles, Minimal Text, Minimal Grid, Wide Grid, Side Rail and Words, shown with your own apps before you use one; your theme and wallpaper stay
+- Six ready-made homes, Metro Tiles, Minimal Text, Minimal Grid, Wide Grid, Side Rail and Words, shown with your own apps before you use one; each brings a color of its own, or keeps yours
 - Undo it at once, or go back to your previous home later in one tap
 - Save the homes you make, or keep them in a file
 - Homes can take turns by time and weekday, and be shared as a picture
 
 **Your layout**
 - Clock, search bar, apps, folders and widgets sit on one grid; drag and resize any of them
+- Drop an app on another to make a folder, and drag it out again to right where you want it
 - Lines show what a box is level with while you move it
 - Tiles for apps, folders, search and widgets, widget stacks that slide or flip, and 18 widgets of Orbit's own next to all your others
 - Tiles can blend from one color into another, each by itself or all together

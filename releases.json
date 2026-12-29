@@ -1,6 +1,39 @@
 [
   {
     "status": "available",
+    "version": "1.0.26",
+    "buildNumber": 27,
+    "tag": "v1.0.26+27",
+    "publishedAt": "2026-12-29T06:39:02Z",
+    "defaultAbi": "arm64-v8a",
+    "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-arm64-v8a.apk",
+    "sha256": "4416925b125ebff096941eab86ec31f8d53e51461a0f9c1960e4536730cdd41b",
+    "sizeBytes": 26795319,
+    "apks": {
+      "arm64-v8a": {
+        "fileName": "orbit-launcher-v1.0.26-arm64-v8a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-arm64-v8a.apk",
+        "sha256": "4416925b125ebff096941eab86ec31f8d53e51461a0f9c1960e4536730cdd41b",
+        "sizeBytes": 26795319
+      },
+      "armeabi-v7a": {
+        "fileName": "orbit-launcher-v1.0.26-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-armeabi-v7a.apk",
+        "sha256": "ddae4440b352d4edd7d64ec19eb3953d7cc5df21e3180b96c11fa1b738b6a459",
+        "sizeBytes": 24630019
+      },
+      "x86_64": {
+        "fileName": "orbit-launcher-v1.0.26-x86_64.apk",
+        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-x86_64.apk",
+        "sha256": "7d447bbb4eb84f1aa597e7c99968122243643b765a0f0a8227dcc0072b3d66b9",
+        "sizeBytes": 28410167
+      }
+    },
+    "releaseNotes": "- chore: bump version to 1.0.26+27 (24c19b8)\n- feat: own names and icons for apps, own icons for folders, and a full-screen folder in one piece (478a015)",
+    "minSupportedBuild": 1
+  },
+  {
+    "status": "available",
     "version": "1.0.25",
     "buildNumber": 26,
     "tag": "v1.0.25+26",
@@ -789,39 +822,6 @@
       }
     },
     "releaseNotes": "- chore: bump version to 1.0.2+3 (0ca48f7)\n- feat: scale-out removal animation and animated reappear on Undo (b2cdbed)\n- feat: faster, safer app loading; live-save favorites; folder empty state (475e6e6)\n- feat: battery & performance screen, overlay toast replacing snackbars (93edd9c)\n- fix: pull-down close only from top, hide hidden apps on home, default clock tap (63bb99e)\n- feat: clock actions, drawer pull-down close, battery improvements (be3f541)\n- feat: search ranking, removal animations, folder app menu, letter bubble animation (0389b07)\n- chore: bump version to 1.0.1+2 (ace3451)",
-    "minSupportedBuild": 1
-  },
-  {
-    "status": "available",
-    "version": "1.0.1",
-    "buildNumber": 2,
-    "tag": "v1.0.1+2",
-    "publishedAt": "2026-12-18T10:51:22Z",
-    "defaultAbi": "arm64-v8a",
-    "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.1+2/orbit-launcher-v1.0.1-arm64-v8a.apk",
-    "sha256": "58755c9a50ff39f527b93c7b25adf75c947fef0db34b0ed5e37ca31e65f5a882",
-    "sizeBytes": 22221760,
-    "apks": {
-      "arm64-v8a": {
-        "fileName": "orbit-launcher-v1.0.1-arm64-v8a.apk",
-        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.1+2/orbit-launcher-v1.0.1-arm64-v8a.apk",
-        "sha256": "58755c9a50ff39f527b93c7b25adf75c947fef0db34b0ed5e37ca31e65f5a882",
-        "sizeBytes": 22221760
-      },
-      "armeabi-v7a": {
-        "fileName": "orbit-launcher-v1.0.1-armeabi-v7a.apk",
-        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.1+2/orbit-launcher-v1.0.1-armeabi-v7a.apk",
-        "sha256": "8a2a063cd80beef1a7f870e53b47f455117fa3c642b2fb6cb42aefc9beb0d82c",
-        "sizeBytes": 19745168
-      },
-      "x86_64": {
-        "fileName": "orbit-launcher-v1.0.1-x86_64.apk",
-        "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.1+2/orbit-launcher-v1.0.1-x86_64.apk",
-        "sha256": "df492cfc2660260a621bfd9ecefd065eb1139b19f883db49a1994e03da595f7b",
-        "sizeBytes": 23771072
-      }
-    },
-    "releaseNotes": "- fix(drawer): reliably auto-open search keyboard (109717c)",
     "minSupportedBuild": 1
   }
 ]

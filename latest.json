@@ -1,33 +1,33 @@
 {
   "status": "available",
-  "version": "1.0.25",
-  "buildNumber": 26,
-  "tag": "v1.0.25+26",
-  "publishedAt": "2026-12-28T14:30:03Z",
+  "version": "1.0.26",
+  "buildNumber": 27,
+  "tag": "v1.0.26+27",
+  "publishedAt": "2026-12-29T06:39:02Z",
   "defaultAbi": "arm64-v8a",
-  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.25+26/orbit-launcher-v1.0.25-arm64-v8a.apk",
-  "sha256": "ee6885ceb038758f643a983e38c2d783ac1c8f2aed0b368916099cb5a4f9937a",
-  "sizeBytes": 26729787,
+  "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-arm64-v8a.apk",
+  "sha256": "4416925b125ebff096941eab86ec31f8d53e51461a0f9c1960e4536730cdd41b",
+  "sizeBytes": 26795319,
   "apks": {
     "arm64-v8a": {
-      "fileName": "orbit-launcher-v1.0.25-arm64-v8a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.25+26/orbit-launcher-v1.0.25-arm64-v8a.apk",
-      "sha256": "ee6885ceb038758f643a983e38c2d783ac1c8f2aed0b368916099cb5a4f9937a",
-      "sizeBytes": 26729787
+      "fileName": "orbit-launcher-v1.0.26-arm64-v8a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-arm64-v8a.apk",
+      "sha256": "4416925b125ebff096941eab86ec31f8d53e51461a0f9c1960e4536730cdd41b",
+      "sizeBytes": 26795319
     },
     "armeabi-v7a": {
-      "fileName": "orbit-launcher-v1.0.25-armeabi-v7a.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.25+26/orbit-launcher-v1.0.25-armeabi-v7a.apk",
-      "sha256": "97800fbe8c64d058c684a3a76cccd6fe5823ca5f17077fd4af6c5db2240db048",
-      "sizeBytes": 24580871
+      "fileName": "orbit-launcher-v1.0.26-armeabi-v7a.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-armeabi-v7a.apk",
+      "sha256": "ddae4440b352d4edd7d64ec19eb3953d7cc5df21e3180b96c11fa1b738b6a459",
+      "sizeBytes": 24630019
     },
     "x86_64": {
-      "fileName": "orbit-launcher-v1.0.25-x86_64.apk",
-      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.25+26/orbit-launcher-v1.0.25-x86_64.apk",
-      "sha256": "385182b7e8ac0036c623057b8a9508819c909a54abc690dc273215b6a68d9dc1",
-      "sizeBytes": 28344631
+      "fileName": "orbit-launcher-v1.0.26-x86_64.apk",
+      "apkUrl": "https://github.com/ToyZ-95/orbit-launcher-releases/releases/download/v1.0.26+27/orbit-launcher-v1.0.26-x86_64.apk",
+      "sha256": "7d447bbb4eb84f1aa597e7c99968122243643b765a0f0a8227dcc0072b3d66b9",
+      "sizeBytes": 28410167
     }
   },
-  "releaseNotes": "- chore: bump version to 1.0.25+26 (174d88a)\n- feat: notifications on home, stacks that go round, and widget alignment (cb67f85)",
+  "releaseNotes": "- chore: bump version to 1.0.26+27 (24c19b8)\n- feat: own names and icons for apps, own icons for folders, and a full-screen folder in one piece (478a015)",
   "minSupportedBuild": 1
 }

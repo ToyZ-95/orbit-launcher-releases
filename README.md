@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <a href="https://toyz-95.github.io/orbit-launcher-releases/support.html"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" height="48" alt="Buy me a coffee"></a>
+</p>
+
+<p align="center">
   <img src="assets/homes/metro-tiles.webp" width="19%" alt="Metro Tiles">
   <img src="assets/homes/minimal-text.webp" width="19%" alt="Minimal Text">
   <img src="assets/homes/minimal-grid.webp" width="19%" alt="Minimal Grid">
@@ -31,15 +35,16 @@
 
 **Homes**
 - Six ready-made homes, Metro Tiles, Minimal Text, Minimal Grid, Wide Grid, Side Rail and Words, shown with your own apps before you use one; each brings a color of its own, or keeps yours
+- Surprise Me makes up a home from your own apps, with a new layout, colors and clock each time; keep the parts you like and tap for another
 - Undo it at once, or go back to your previous home later in one tap
 - Save the homes you make, or keep them in a file
 - Homes can take turns by time and weekday, and be shared as a picture
 
 **Your layout**
 - Clock, search bar, apps, folders and widgets sit on one grid; drag and resize any of them
-- Drop an app on another to make a folder, and drag it out again to right where you want it
+- Drop an app on another to make a folder, and drag it out again to right where you want it; put the apps inside in your own order
 - Lines show what a box is level with while you move it
-- Tiles for apps, folders, search and widgets, widget stacks that slide or flip, and 18 widgets of Orbit's own next to all your others
+- Tiles for apps, folders, search and widgets, widget stacks that slide or flip, and 19 widgets of Orbit's own next to all your others
 - Tiles can blend from one color into another, each by itself or all together
 - Edge to edge: tiles reach every side of the screen
 
@@ -50,14 +55,15 @@
 
 **Your day**
 - A Today page with to-dos, notes, screen time, notifications, calendar, music and news
+- A widget for a single app: today’s time, how often you opened it, the last seven days, or what is left of your limit
 - Focus mode: only the apps you allow, for as long as you set
 - Timers, rounds with breaks and a stopwatch that go on while Orbit is closed
 - Streaks for the things you want to keep up, with check-ins, rest days and a graph of the last year
 
 **Your look**
-- 12 clock styles, 24 themes, and colors taken from your wallpaper
+- 20 clock styles, 24 themes, and colors taken from your wallpaper
 - 47 fonts, or your own TTF and OTF files
-- Icon packs, icon shapes and colors
+- Icon packs, icon shapes and colors, and an icon and name of your own for any app or folder
 
 <p align="center">
   <img src="assets/screens/align.webp" width="19%" alt="Moving a box on home">

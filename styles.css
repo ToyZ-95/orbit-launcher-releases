@@ -161,6 +161,10 @@ kbd {
   white-space: nowrap;
 }
 
+/* Before and after */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; justify-self: center; width: min(100%, 460px); }
+.pair img { border-radius: 26px; box-shadow: 0 0 0 1px var(--line), 0 24px 50px -18px rgb(0 0 0 / .55); }
+
 /* More screens, side by side */
 .also { margin-top: 88px; }
 .also h2 { max-width: 1240px; margin: 0 auto; padding: 0 var(--edge); }
@@ -174,6 +178,7 @@ kbd {
   scrollbar-width: none;
 }
 .strip::-webkit-scrollbar { display: none; }
+.surprise > p { max-width: 1240px; margin: 14px auto 0; padding: 0 max(var(--edge), calc(100% - 40em)) 0 var(--edge); color: var(--soft); }
 .strip figure { flex: none; width: min(56vw, 220px); scroll-snap-align: start; }
 .strip img { border-radius: 26px; box-shadow: 0 0 0 1px var(--line); background: var(--panel); }
 .strip strong { display: block; margin-top: 14px; font-weight: 600; font-size: 1.15rem; }
